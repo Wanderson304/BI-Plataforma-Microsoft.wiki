@@ -1,9 +1,19 @@
 
 **Modelagem DW**
 
+**Básicos**
+
 1 - [ Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES](https://www.udemy.com/course/-modelagem-dados-em-dw-e-curso-sql-para-iniciantes/) <br>
 
 2 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/) <br>
+
+**Avançados**
+
+1 - [Formação Analista de Data Warehouse - Fase I](http://ead.bidobrasil.com.br/courses/fase-i-formacao-analista-de-data-warehouse) <br>
+2 - [Formação Analista de Data Warehouse - Fase II](http://ead.bidobrasil.com.br/courses/fase-ii-formacao-analista-de-data-warehouse) <br>
+3 - [Melhores Práticas para Projetos de ETL](http://ead.bidobrasil.com.br/courses/melhores-praticas-para-projetos-de-etl) <br>
+
+
 
 
 
