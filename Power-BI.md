@@ -6,7 +6,7 @@
 3 - [Curso Básico de Power BI](https://www.youtube.com/watch?v=lFdva6LcTAY&list=PLWfPHxJoa7zut9rfJQadu9KycCSb3XPRF) <br>
 4 - [Dax e Modelagem](https://www.youtube.com/watch?v=fj9jAAYY0w8&list=PL6qGoGo_99387GmdWAo7Sg4UXzxSl27VD) <br>
 5 - [Power BI Introdução ao Power BI](https://www.youtube.com/watch?v=VjEJB5TTHiQ&list=PLV-9aagMq_koV4BVilwsb99f8DwHdMLCM) <br>
-5 - [Power BI Aplicado a Problemas Reais - Métricas + KPI's ](https://www.udemy.com/course/power-bi-aplicado/) <br>
-6 - [Business Intelligence com Power BI - Estudos de Caso](https://www.udemy.com/course/curso-power-bi-estudos-de-caso/) <br>
+6 - [Power BI Aplicado a Problemas Reais - Métricas + KPI's ](https://www.udemy.com/course/power-bi-aplicado/) <br>
+7 - [Business Intelligence com Power BI - Estudos de Caso](https://www.udemy.com/course/curso-power-bi-estudos-de-caso/) <br>
 
 - Ver o curso da Data Science  
