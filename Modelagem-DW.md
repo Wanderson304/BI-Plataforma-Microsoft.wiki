@@ -1,15 +1,9 @@
 
 **Modelagem DW**
 
-https://www.udemy.com/course/-modelagem-dados-em-dw-e-curso-sql-para-iniciantes/
+1 - [ Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES](https://www.udemy.com/course/-modelagem-dados-em-dw-e-curso-sql-para-iniciantes/) <br>
 
-https://www.udemy.com/course/curso-completo-business-intelligence/
-
-https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/
+2 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/) <br>
 
 
-https://www.udemy.com/pt/topic/data-warehouse/
 
-
-POWER EM vba
-https://www.aprenderexcel.com.br/2017/vba/enviando-e-mail-diretamente-pelo-excel
