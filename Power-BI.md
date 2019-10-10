@@ -11,7 +11,7 @@
 
 **Outros**
 
-[Serie channel9](https://channel9.msdn.com/Shows/Power-BI-Tips-and-Tricks) <br>
+[Serie Power BI channel9](https://channel9.msdn.com/Shows/Power-BI-Tips-and-Tricks) <br>
 
 **Obs**
 - Ver o curso da Data Science  
