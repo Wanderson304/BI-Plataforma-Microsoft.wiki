@@ -9,4 +9,9 @@
 6 - [Power BI Aplicado a Problemas Reais - Métricas + KPI's ](https://www.udemy.com/course/power-bi-aplicado/) <br>
 7 - [Business Intelligence com Power BI - Estudos de Caso](https://www.udemy.com/course/curso-power-bi-estudos-de-caso/) <br>
 
+**Outros**
+
+[Serie channel9](https://channel9.msdn.com/Shows/Power-BI-Tips-and-Tricks) <br>
+
+**Obs**
 - Ver o curso da Data Science  
