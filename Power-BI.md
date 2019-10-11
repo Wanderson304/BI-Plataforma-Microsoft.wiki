@@ -11,7 +11,10 @@
 
 **Outros**
 
+[Documentação do Power BI](https://docs.microsoft.com/pt-br/power-bi/) <br>
 [Serie Power BI channel9](https://channel9.msdn.com/Shows/Power-BI-Tips-and-Tricks) <br>
 
 **Obs**
 - Ver o curso da Data Science  
+
+
