@@ -7,6 +7,8 @@
 
 2 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/) <br>
 
+[Retornar a Data-Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Treinamentos/_edit) <br>
+
 **Avançados**
 
 1 - [Formação Analista de Data Warehouse - Fase I](http://ead.bidobrasil.com.br/courses/fase-i-formacao-analista-de-data-warehouse) <br>
