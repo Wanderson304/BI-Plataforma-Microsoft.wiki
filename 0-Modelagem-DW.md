@@ -17,7 +17,7 @@
 
 **Artigos**
 
-[Data Warehousing](https://www.1keydata.com/datawarehousing/datawarehouse.html) <br>
+[Data Warehousing](https://www.1keydata.com/datawarehousing/datawarehouse.html) - Leitura fundamental <br>
 
 
 
