@@ -15,6 +15,10 @@
 2 - [Formação Analista de Data Warehouse - Fase II](http://ead.bidobrasil.com.br/courses/fase-ii-formacao-analista-de-data-warehouse) <br>
 3 - [Melhores Práticas para Projetos de ETL](http://ead.bidobrasil.com.br/courses/melhores-praticas-para-projetos-de-etl) <br>
 
+**Artigos**
+
+[Data Warehousing](https://www.1keydata.com/datawarehousing/datawarehouse.html) <br>
+
 
 
 
