@@ -19,6 +19,7 @@
 
 **Artigos**
 
+[Data Warehouse: Tudo o que você precisa saber!](https://www.cetax.com.br/data-warehouse/) <br>
 [Data Warehousing](https://www.1keydata.com/datawarehousing/datawarehouse.html) - Leitura fundamental <br>
 
 
