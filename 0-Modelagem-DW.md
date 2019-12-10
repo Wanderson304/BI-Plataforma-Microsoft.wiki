@@ -23,6 +23,7 @@
 
 [Data Warehouse: Tudo o que você precisa saber!](https://www.cetax.com.br/data-warehouse/) <br>
 [Data Warehousing](https://www.1keydata.com/datawarehousing/datawarehouse.html) - Leitura fundamental <br>
+[Etapas na implementação de um DW. Metodologia para a construção de um DW.](https://www.dataprix.net/pt-pt/blogs/respinosamilla/etapas-na-implementa-o-um-dw-metodologia-constru-o-um-dw) <br>
 
 
 
