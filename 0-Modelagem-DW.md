@@ -13,8 +13,6 @@
 
 [Retornar a Data-Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Treinamentos/_edit) <br>
 
-**Avançados** - Em Observação.
-
 1 - [Formação Analista de Data Warehouse - Fase I](http://ead.bidobrasil.com.br/courses/fase-i-formacao-analista-de-data-warehouse) <br>
 2 - [Formação Analista de Data Warehouse - Fase II](http://ead.bidobrasil.com.br/courses/fase-ii-formacao-analista-de-data-warehouse) <br>
 3 - [Melhores Práticas para Projetos de ETL](http://ead.bidobrasil.com.br/courses/melhores-praticas-para-projetos-de-etl) <br>
