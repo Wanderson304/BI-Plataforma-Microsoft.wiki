@@ -1,6 +1,13 @@
 
 **Excel**
 
+**Treinamentos**
+
+[Curso Excel Intermediário ](https://www.youtube.com/watch?v=VaKbOe2HFM8&list=PLzvC9cY3K2t3B6wpyx6evImTvE626Q9tr) <br>
+[Excel avançado I](https://www.youtube.com/watch?v=ukKCje8DLzU&list=PL4LwlqNrfK1sb6VicCFTbWwxQFweSNKfO) <br>
+[Excel avançado II](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) <br>
+[Excel avançado III](https://www.youtube.com/watch?v=6ziOfWpsuZU&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK) <BR>
+
 **Canais Youtube**
 
 [Tudo com Excel](https://www.youtube.com/channel/UCX_rHvDHqGUBw3nB8UaWyqg) <br>
