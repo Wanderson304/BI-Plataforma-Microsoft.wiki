@@ -4,7 +4,7 @@
 **Treinamentos**
 
 [Excel Intermediário](https://www.youtube.com/watch?v=VaKbOe2HFM8&list=PLzvC9cY3K2t3B6wpyx6evImTvE626Q9tr) - OK <br>
-[Excel avançado I](https://www.youtube.com/watch?v=ukKCje8DLzU&list=PL4LwlqNrfK1sb6VicCFTbWwxQFweSNKfO) -Aula 08 - OK <br>
+[Excel avançado I](https://www.youtube.com/watch?v=ukKCje8DLzU&list=PL4LwlqNrfK1sb6VicCFTbWwxQFweSNKfO) -Aula 10 - OK <br>
 [Excel avançado II](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) - OK <br>
 [Excel avançado III](https://www.youtube.com/watch?v=6ziOfWpsuZU&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK) <BR>
 
