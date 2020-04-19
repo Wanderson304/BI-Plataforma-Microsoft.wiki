@@ -28,6 +28,12 @@
 
 **Curso** __Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES__ <br>
 
+**Data Warehouse - Principais etapas do desenvolvimento** <br>
+- _Indetificação dos indicadores_ <br>
+- _Modelagem dimencional_ <br>
+- _ETL + Carga_ <br>
+- _Criação dos Relatórios_ (Ferramenta OLAP) <br>
+- _Pós-Implantação_ <br>
 
 
 
