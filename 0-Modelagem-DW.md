@@ -26,6 +26,12 @@
 [Etapas na implementação de um DW. Metodologia para a construção de um DW.](https://www.dataprix.net/pt-pt/blogs/respinosamilla/etapas-na-implementa-o-um-dw-metodologia-constru-o-um-dw) <br>
 
 
+**Anotações de aulas** <br>
+
+**Curso** __Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES__ <br>
+
+
+
 
 
 
