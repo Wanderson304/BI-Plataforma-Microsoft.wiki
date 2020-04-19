@@ -29,11 +29,20 @@
 **Curso** __Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES__ <br>
 
 **Data Warehouse - Principais etapas do desenvolvimento** <br>
-- _Indetificação dos indicadores_ <br>
-- _Modelagem dimencional_ <br>
-- _ETL + Carga_ <br>
-- _Criação dos Relatórios_ (Ferramenta OLAP) <br>
-- _Pós-Implantação_ <br>
+
+- **Indetificação dos indicadores**<br>
+    _Um Indicador-chave de desempenho, são ferramentas de gestão para se realizar a medição e o consequente nível de_ <br>
+    _desempenho e sucesso de uma organização ou de um determinado processo, focando no “como” e indicando quão bem os_ <br>
+   _processos dessa empresa estão, permitindo que seus objetivos sejam alcançados._[Saiba mais](https://www.siteware.com.br/metodologias/exemplos-de-indicadores-de-desempenho-nas-empresas/) <br>
+
+- **Modelagem dimencional** <br>
+    _Modelagem dimensional é uma técnica de projeto lógico normalmente usada para data warehouses que contrasta com a_ <br>
+    _modelagem entidade-relacionamento. Segundo o prof. Kimball, a modelagem dimensional é a única técnica viável para_ <br>
+    _bancos de dados que devem responder consultas em um data warehouse._ [Saiba mais](https://pt.wikipedia.org/wiki/Modelagem_dimensional) <br>
+
+- **ETL + Carga**<br>
+- **Criação dos Relatórios**(Ferramenta OLAP) <br>
+- **Pós-Implantação** <br>
 
 
 
