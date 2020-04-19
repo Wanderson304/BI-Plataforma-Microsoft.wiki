@@ -9,8 +9,6 @@
 
 3 - [Desenhando Modelos Dimensionais para Data Warehouses (DIM1000)](https://ead.openin.com.br/curso/dim1000-desenhando-modelos-de-dados-dimensionais-para-data-warehouses/) <br>
 
-4 - [Design e Implementação de Data Warehouses](https://www.datascienceacademy.com.br/course?courseid=design-e-implementacao-de-data-warehouses) <br>
-
 [Retornar a Data Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
 **Avançado - Em observação**
