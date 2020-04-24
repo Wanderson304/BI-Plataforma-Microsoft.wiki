@@ -84,7 +84,8 @@
 [Calculo de Porcentagem de comissão](https://www.youtube.com/watch?v=PZXeHdzRlcQ&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA&index=12) <br>
 
 
-**Séries**
+**Séries**<br>
 [Lives da PenseExcel.com](https://www.youtube.com/watch?v=IzFLtpvl9Z0&list=PL9stJy9gSPZdPVOU1diFEd0_YcB1iC80i) <br>
 
-
+**Outros** <br>
+[Formulas em inglês](https://www.guiadoexcel.com.br/traducao-das-formulas-excel-ingles-portugues/) <br>
