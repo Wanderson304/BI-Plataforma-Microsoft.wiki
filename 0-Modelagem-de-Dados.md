@@ -1,7 +1,12 @@
 
 **Modelagem de Dados**
 
-[Database Normalization](https://www.1keydata.com/database-normalization/) <BR>
+**Treinamentos**
 
+[Modelagem de Dados em Banco de Dados Relacional](https://www.udemy.com/course/modelagem-de-dados-em-banco-de-dados-relacional/) <br>
+
+**Outros**
+
+[Database Normalization](https://www.1keydata.com/database-normalization/) <BR>
 [Gerador de Dados Fake Generator](https://pt.fakenamegenerator.com/) <br>
 [Gerador de Dados Mockaroo ](https://www.mockaroo.com/) <br>
