@@ -3,7 +3,8 @@
 
 **Treinamentos**
 
-[Modelagem de Dados em Banco de Dados Relacional](https://www.udemy.com/course/modelagem-de-dados-em-banco-de-dados-relacional/) <br>
+1 - [Modelagem de Dados em Banco de Dados Relacional](https://www.udemy.com/course/modelagem-de-dados-em-banco-de-dados-relacional/) <br>
+2 - [Banco de Dados com Modelagem de Dados, Ferramenta CASE e SQL](https://www.udemy.com/course/modelagem-de-dados-sql-basico/) <br>
 
 **Outros**
 
