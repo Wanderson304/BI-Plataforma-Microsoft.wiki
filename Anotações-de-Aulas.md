@@ -1,6 +1,6 @@
 **Anotações de Aulas**
 
 **Obs:** <br>
-                Os anotações aqui foram feitas durante aulas de POwer BI.
-                Segue uma ordem cronológica de anotações, erros e observações.
+                _As anotações aqui foram feitas durante aulas de Power BI._ <br>
+                _Segue uma ordem cronológica de anotações, erros e observações._
          
