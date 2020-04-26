@@ -1,2 +1,0 @@
-
-**Case Call Center Cobrança**
