@@ -44,8 +44,8 @@
 - **Criação dos Relatórios**(Ferramenta OLAP) <br>
 - **Pós-Implantação** <br>
 
-**Obs:** Sempre modele as as **tal_fato** a partir das **tbl_dimensões**. <br>
-     A partir de varias dimenções você pode criar varias tabelas atos.
+**Obs:** Sempre modele as as **tbl_fato** a partir das **tbl_dimensões**. <br>
+     A partir de varias dimensões você pode criar várias tabelas fatos.
 
 
 
