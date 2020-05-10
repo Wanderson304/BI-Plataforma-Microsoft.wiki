@@ -8,6 +8,8 @@
 [Excel avançado II](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) - OK <br>
 [Excel avançado III](https://www.youtube.com/watch?v=6ziOfWpsuZU&list=PLWfPHxJoa7zv_j14Lj5B8BWW3cht0qewK) <BR>
 
+**Obs:** Avançar para os cursos de Dash... <br>
+
 **Canais Youtube**
 
 [Tudo com Excel](https://www.youtube.com/channel/UCX_rHvDHqGUBw3nB8UaWyqg) <br>
