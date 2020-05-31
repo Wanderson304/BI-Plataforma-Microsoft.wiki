@@ -3,6 +3,7 @@
 
 **Doumentação**
 
+[Doc para Administradores](https://docs.microsoft.com/pt-br/power-bi/admin/) <br>
 
 **Formação**
 
