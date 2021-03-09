@@ -19,6 +19,8 @@
 **Outros**
 
 [Documentação do Power BI](https://docs.microsoft.com/pt-br/power-bi/) - [Parei aqui](https://docs.microsoft.com/pt-br/power-bi/service-dataflows-overview)<br>
+[Documentação de ataulização Power BI](https://docs.microsoft.com/pt-br/power-bi/connect-data/refresh-scheduled-refresh) <br>
+
 [Blog Power BI EUA](https://powerbi.microsoft.com/pt-br/blog/) <br>
 [Serie Power BI channel9](https://channel9.msdn.com/Shows/Power-BI-Tips-and-Tricks) <br>
 [Modelos de relatórios](http://powerbiarte.com.br/) <br>
