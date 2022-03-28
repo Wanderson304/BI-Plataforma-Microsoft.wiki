@@ -18,6 +18,7 @@
 
 **Outros**
 
+[Ferramenta Bravo.bi]( https://bravo.bi/) <br>
 [Documentação do Power BI](https://docs.microsoft.com/pt-br/power-bi/) - [Parei aqui](https://docs.microsoft.com/pt-br/power-bi/service-dataflows-overview)<br>
 [Documentação de ataulização Power BI](https://docs.microsoft.com/pt-br/power-bi/connect-data/refresh-scheduled-refresh) <br>
 
