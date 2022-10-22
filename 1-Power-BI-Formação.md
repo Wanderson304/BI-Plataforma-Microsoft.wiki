@@ -34,6 +34,8 @@
 [Tabelas em relatórios e dashboards do Power BI](https://docs.microsoft.com/pt-br/power-bi/visuals/power-bi-visualization-tables) <br>
 [Gráficos de cascata no Power BI](https://docs.microsoft.com/pt-br/power-bi/visuals/power-bi-visualization-waterfall-charts) <br>
 [Tipo de vizualização no Power BI - Todos](https://docs.microsoft.com/pt-br/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a) <br>
+[[Power BI] 11 Formas de Compartilhar - Parte 1: Contas Gratuitas](https://www.youtube.com/watch?v=atVgYkmRO94&t=20s) - [[ TOP ]]<br> 
+[[Power BI] 11 Formas de Compartilhar - Parte 2: PRO, Sharepoint e Espaço de Trabalho](https://www.youtube.com/watch?v=0aPXOnrjrvI&t=9s)  - [[ TOP ]]<br>
 
 **Obs**
 - Ver o curso da Data Science  
