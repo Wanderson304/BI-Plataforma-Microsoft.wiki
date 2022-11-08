@@ -1,5 +1,9 @@
-
 **Treinamentos Power BI**
+
+[Ferramenta Bravo.bi]( https://bravo.bi/) <br>
+[Documentação do Power BI](https://docs.microsoft.com/pt-br/power-bi/) - [Parei aqui](https://docs.microsoft.com/pt-br/power-bi/service-dataflows-overview)<br>
+[Doc de administração Power BI](https://learn.microsoft.com/pt-br/power-bi/admin/service-admin-administering-power-bi-in-your-organization) <br>
+[Documentação de ataulização Power BI](https://docs.microsoft.com/pt-br/power-bi/connect-data/refresh-scheduled-refresh) <br>
 
 1 - [Power BI na Real](https://www.youtube.com/watch?v=kea3owj2YSE&list=PLlOVtw2bs-TjBsw7e_Q1sk6D7sv7JHI5c) - Aula 15 - OK<br>
 2 - [Formação DAX](https://github.com/Wanderson304/BI-Plataforma-Microaoft-/wiki/1.4-DAX) <br>
@@ -17,10 +21,6 @@
 [Seguir para formação Data Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
 **Outros**
-
-[Ferramenta Bravo.bi]( https://bravo.bi/) <br>
-[Documentação do Power BI](https://docs.microsoft.com/pt-br/power-bi/) - [Parei aqui](https://docs.microsoft.com/pt-br/power-bi/service-dataflows-overview)<br>
-[Documentação de ataulização Power BI](https://docs.microsoft.com/pt-br/power-bi/connect-data/refresh-scheduled-refresh) <br>
 
 [Blog Power BI EUA](https://powerbi.microsoft.com/pt-br/blog/) <br>
 [Serie Power BI channel9](https://channel9.msdn.com/Shows/Power-BI-Tips-and-Tricks) <br>
