@@ -22,8 +22,10 @@ Associado a [Modelagem de Dados](https://github.com/Wanderson304/SQL-Sever/wiki/
 2 - [3001 - Powerdesigner e introdução a modelagem do carrinho de compras](https://www.youtube.com/watch?v=A9LSwNtRrkM) <br>
 3 - [3002 Powerdesigner Modelando Entidade Cidade e Clientes](https://www.youtube.com/watch?v=32OAti4tgjk) <br>
 4 - [3003 Powerdesigner Relacionamentos SQL e modelo Fisico](https://www.youtube.com/watch?v=a6JOSfy7Z90) <br>
-4 - []() <br>
-4 - []() <br>
+5 - [Configuração básica para melhor visualização do modelo de dados](https://www.youtube.com/watch?v=84TG5nJvKPA&list=PLIXhRNWbV9GAdjaaJL1bcr7vEFzd62ktu) <br>
+6 - [Como alterar quantidade máxima de caracteres no nome de uma tabela ou coluna?](https://www.youtube.com/watch?v=tPzsl_eVGBc&list=PLIXhRNWbV9GAdjaaJL1bcr7vEFzd62ktu&index=2) <br>
+7 - [Como salvar o modelo de dados em formato PDF](https://www.youtube.com/watch?v=gWS-QztEMps&list=PLIXhRNWbV9GAdjaaJL1bcr7vEFzd62ktu&index=3) <br>
+8 - [SAP PowerDesigner](https://www.youtube.com/watch?v=0atQKpFeHtU&list=PL7vI3xxFGqge9IWUJmuyvq3aQNDR1nM7m) <br>
 
 
 **Outros**
