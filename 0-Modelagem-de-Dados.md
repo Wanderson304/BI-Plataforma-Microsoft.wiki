@@ -7,6 +7,7 @@
 2 - [Banco de Dados com Modelagem de Dados, Ferramenta CASE e SQL](https://www.udemy.com/course/modelagem-de-dados-sql-basico/) <br>
 
 Associado a [Modelagem de Dados](https://github.com/Wanderson304/SQL-Sever/wiki/0-Modelagem-de-Dados/_edit)
+
 **Ferramenta de Modelagem**
 
 **_SQL Power Architect_**
