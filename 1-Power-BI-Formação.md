@@ -2,7 +2,7 @@
 
 [Ferramenta Bravo.bi]( https://bravo.bi/) <br>
 [Documentação do Power BI](https://docs.microsoft.com/pt-br/power-bi/) - [Parei aqui](https://docs.microsoft.com/pt-br/power-bi/service-dataflows-overview)<br>
-[Doc de administração Power BI](https://learn.microsoft.com/pt-br/power-bi/admin/service-admin-administering-power-bi-in-your-organization) <br>
+[Doc de administração Power BI](https://learn.microsoft.com/pt-br/power-bi/admin/service-admin-administering-power-bi-in-your-organization) - [[Focar]]<br>
 [Documentação de ataulização Power BI](https://docs.microsoft.com/pt-br/power-bi/connect-data/refresh-scheduled-refresh) <br>
 
 1 - [Power BI na Real](https://www.youtube.com/watch?v=kea3owj2YSE&list=PLlOVtw2bs-TjBsw7e_Q1sk6D7sv7JHI5c) - Aula 15 - OK<br>
