@@ -4,9 +4,11 @@
 **Doumentação**
 
 [Doc para Administradores](https://docs.microsoft.com/pt-br/power-bi/admin/) <br>
+[Doc Monitoramento e Gerenciamento do Power BI](https://learn.microsoft.com/pt-br/power-bi/admin/service-admin-portal) <br>
 
 **Formação**
 
+[Entender a função de administrador do Power BI](https://learn.microsoft.com/pt-br/training/modules/power-bi-admin-intro/) <br>
 [Power BI - Implantação e Administração](https://www.udemy.com/course/powerbi-implantacao/) <br>
 
 
