@@ -3,7 +3,7 @@
 
 **Doumentação**
 
-[Doc para Administradores](https://docs.microsoft.com/pt-br/power-bi/admin/) <br>
+[Doc Microsoft Fabric para administradores](https://docs.microsoft.com/pt-br/power-bi/admin/) <br>
 [Doc Monitoramento e Gerenciamento do Power BI](https://learn.microsoft.com/pt-br/power-bi/admin/service-admin-portal) <br>
 
 **Formação**
