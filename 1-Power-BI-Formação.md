@@ -5,6 +5,11 @@
 [Doc de administração Power BI](https://learn.microsoft.com/pt-br/power-bi/admin/service-admin-administering-power-bi-in-your-organization) - [[Focar]]<br>
 [Documentação de ataulização Power BI](https://docs.microsoft.com/pt-br/power-bi/connect-data/refresh-scheduled-refresh) <br>
 
+0.1 - [Curso Básico de Power BI](https://www.youtube.com/watch?v=i32LFXH_7vA&list=PLxjKFMYkZ9OegeivH4_Laqt2rhCDMnLdi) <br>
+0.2 - [Curso Básico de Power BI](https://www.youtube.com/watch?v=YO1Tn1z2grE&list=PLxjKFMYkZ9OdkcIZVh3vCFfV99o1CHVaX) <br>
+0.3 - [Curso Básico de Fórmulas DAX ](https://www.youtube.com/watch?v=EGgukRGLOK4&list=PLxjKFMYkZ9OdBK4fKFBNYHRwj8o3fe_Yk) <br>
+0.4 - [CURSO DE POWER BI](https://www.youtube.com/watch?v=YRyqyk7uuGg&list=PLsNxJCQDqFwJm0a4L-nXZp2XfxlNoQ1Ib) <br>
+
 1 - [Power BI na Real](https://www.youtube.com/watch?v=kea3owj2YSE&list=PLlOVtw2bs-TjBsw7e_Q1sk6D7sv7JHI5c) - Aula 15 - OK<br>
 2 - [Formação DAX](https://github.com/Wanderson304/BI-Plataforma-Microaoft-/wiki/1.4-DAX) <br>
 3 - [Karine Lago](https://www.youtube.com/watch?v=VjEJB5TTHiQ&list=PLV-9aagMq_koV4BVilwsb99f8DwHdMLCM) <br> 
