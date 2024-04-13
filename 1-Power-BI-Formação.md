@@ -90,6 +90,7 @@ Associado a [Gestao de Operação de Banco de Dados](https://github.com/Wanderso
 
 **Sites e Blogs**
 
+[Xperiun | Data Analytics](https://www.youtube.com/@Xperiun_) <br> - [[TOP] - Veja os Projetos
 [Power BI arts](http://www.powerbiarte.com.br/index.php) <br>
 [Powerbi Tips](https://powerbi.tips/) <br>
 [sqlbi](https://www.sqlbi.com/) <br>
