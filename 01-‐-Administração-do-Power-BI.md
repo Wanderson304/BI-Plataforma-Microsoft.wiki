@@ -10,5 +10,6 @@
 
 [Entender a função de administrador do Power BI](https://learn.microsoft.com/pt-br/training/modules/power-bi-admin-intro/) <br>
 [Power BI - Implantação e Administração](https://www.udemy.com/course/powerbi-implantacao/) <br>
+[Implementar e gerenciar um ambiente analítico](https://learn.microsoft.com/en-us/training/paths/implement-manage-analytics-environment/) <br>
 
 
