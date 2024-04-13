@@ -9,7 +9,9 @@
 0.1 - [Curso Básico de Power BI](https://www.youtube.com/watch?v=i32LFXH_7vA&list=PLxjKFMYkZ9OegeivH4_Laqt2rhCDMnLdi) <br>
 0.2 - [Curso Básico de Power BI](https://www.youtube.com/watch?v=YO1Tn1z2grE&list=PLxjKFMYkZ9OdkcIZVh3vCFfV99o1CHVaX) <br>
 0.3 - [Curso Básico de Fórmulas DAX ](https://www.youtube.com/watch?v=EGgukRGLOK4&list=PLxjKFMYkZ9OdBK4fKFBNYHRwj8o3fe_Yk) <br>
+
 0.4 - [CURSO DE POWER BI](https://www.youtube.com/watch?v=YRyqyk7uuGg&list=PLsNxJCQDqFwJm0a4L-nXZp2XfxlNoQ1Ib) <br>
+0.4 - [POWER BI  Séries](https://www.youtube.com/watch?v=UFGe25gydxo&list=PLxjKFMYkZ9OfDG_LkQ3Txln5BqLZY5iac) <br>
 
 0.5 - [Projeto 1](https://www.youtube.com/watch?v=6RgkKT6Vc-k) <br>
 0.6 - [Projeto 2](https://www.youtube.com/watch?v=QMhz0j88Ux4) <br>
