@@ -99,7 +99,7 @@ Associado a [Gestao de Operação de Banco de Dados](https://github.com/Wanderso
 **Sites e Blogs**
 
 [Xperiun | Data Analytics](https://www.youtube.com/@Xperiun_) - [[TOP]] - Veja os Projetos <br> 
-[](https://www.youtube.com/@carloselioterio) - [[Coleção de POwer BI]]<br>
+[Carlos Elioterio](https://www.youtube.com/@carloselioterio) - [[Coleção de POwer BI]]<br>
 [Power BI arts](http://www.powerbiarte.com.br/index.php) <br>
 [Powerbi Tips](https://powerbi.tips/) <br>
 [sqlbi](https://www.sqlbi.com/) <br>
