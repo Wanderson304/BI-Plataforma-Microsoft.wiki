@@ -6,7 +6,7 @@
 [Documentação de atualização Power BI](https://docs.microsoft.com/pt-br/power-bi/connect-data/refresh-scheduled-refresh) <br>
 [Xperiun](https://app.xperiun.com/home) - [[Plataforma de curso de Power BI]]<br>
 
-0.0 - [CURSO GRATUITO de Power BI](https://www.youtube.com/watch?v=KoTEjo2q8WM&t=10s) - ... <br>
+0.0 - [CURSO GRATUITO de Power BI](https://www.youtube.com/watch?v=KoTEjo2q8WM&t=10s) - 00:41:40 <br>
 0.1 - [Curso Básico de Power BI](https://www.youtube.com/watch?v=i32LFXH_7vA&list=PLxjKFMYkZ9OegeivH4_Laqt2rhCDMnLdi) <br>
 0.2 - [Curso Básico de Power BI](https://www.youtube.com/watch?v=YO1Tn1z2grE&list=PLxjKFMYkZ9OdkcIZVh3vCFfV99o1CHVaX) <br>
 0.3 - [Curso Básico de Fórmulas DAX ](https://www.youtube.com/watch?v=EGgukRGLOK4&list=PLxjKFMYkZ9OdBK4fKFBNYHRwj8o3fe_Yk) <br>
