@@ -95,6 +95,7 @@ Associado a [Gestao de Operação de Banco de Dados](https://github.com/Wanderso
 [Quando Usar a SUM e SUMX](https://www.youtube.com/watch?v=jcO1BZeY1bc) <br>
 [Power BI – Tratando Dados em Branco](https://www.bidoconceitoapratica.com.br/2018/09/26/power-bi-tratando-dados-em-branco/) <br>
 [BLANK](https://docs.microsoft.com/pt-br/dax/blank-function-dax) <br>
+[Como Combinar Várias Abas do Excel em Uma Única Tabela no Power BI | Aprenda Power BI](https://www.youtube.com/watch?v=Pue4kzs6VD0) <br>
 
 **Sites e Blogs**
 
