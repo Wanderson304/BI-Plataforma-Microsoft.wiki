@@ -72,6 +72,7 @@ Associado a [BI-Excel](https://github.com/Wanderson304/BI-Excel/wiki/0-Forma%C3%
 [Caixa de combinação e PROCV](https://www.youtube.com/watch?v=hPtxrLfyysI) <br>
 [DESLOC](https://www.youtube.com/watch?v=KXSBjTJNGjA) <br>
 [CONT.SE](Como Utilizar Cont.SE para Fazer CONTAGEM com Critérios no EXCEL) <br>
+[Função SE com Função CONT SE com Função OU - Como UNIR Fórmulas no Excel](https://www.youtube.com/watch?v=JG9xohlwaz4) <br>
 
 **VBA**
 
