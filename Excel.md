@@ -1,6 +1,8 @@
 
 **Excel**
 
+Associado a [BI-Excel](https://github.com/Wanderson304/BI-Excel/wiki/0-Forma%C3%A7%C3%A3o) <br>
+
 **Treinamentos**
 
 [Excel Intermediário](https://www.youtube.com/watch?v=VaKbOe2HFM8&list=PLzvC9cY3K2t3B6wpyx6evImTvE626Q9tr) - OK <br>
