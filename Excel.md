@@ -71,6 +71,7 @@ Associado a [BI-Excel](https://github.com/Wanderson304/BI-Excel/wiki/0-Forma%C3%
 [Desbravando o PROCV](https://www.youtube.com/watch?v=dUV-qYparYs) <br>
 [Caixa de combinação e PROCV](https://www.youtube.com/watch?v=hPtxrLfyysI) <br>
 [DESLOC](https://www.youtube.com/watch?v=KXSBjTJNGjA) <br>
+[CONT.SE](Como Utilizar Cont.SE para Fazer CONTAGEM com Critérios no EXCEL) <br>
 
 **VBA**
 
@@ -93,3 +94,6 @@ Associado a [BI-Excel](https://github.com/Wanderson304/BI-Excel/wiki/0-Forma%C3%
 
 **Outros** <br>
 [Formulas em inglês](https://www.guiadoexcel.com.br/traducao-das-formulas-excel-ingles-portugues/) <br>
+[Gráfico de Barras com Progresso no Excel - Aprenda a Criar este Gráfico para seus Dashboards](https://www.youtube.com/watch?v=6x_IK2YNSeY&t=394s) <br>
+[Barra de Progresso Automática com CheckList no Excel | Planilha Dinâmica e Interativa](https://www.youtube.com/watch?v=mU05sSY7Sy4) <br>
+
