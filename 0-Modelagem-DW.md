@@ -3,8 +3,8 @@
 
 **Básicos**
 
-1 - [ Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES](https://www.udemy.com/course/-modelagem-dados-em-dw-e-curso-sql-para-iniciantes/) - OK<br>
-2 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/) <br>
+1.0 - [ Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES](https://www.udemy.com/course/-modelagem-dados-em-dw-e-curso-sql-para-iniciantes/) - Aula 01 - ... <br>
+1.1 - [Modelagem do Data Warehouse](https://www.alura.com.br/curso-online-modelagem-data-warehouse-atributos-hierarquia-indicadores) <br>
 
 [Retornar a Data Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
