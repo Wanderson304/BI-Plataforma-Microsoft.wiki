@@ -4,7 +4,8 @@
 Associado a [Modelagem de Dados](https://github.com/Wanderson304/SQL-Sever/wiki/0-Modelagem-de-Dados/_edit)
 
 1 - [Modelagem de Dados em Banco de Dados Relacional](https://www.udemy.com/course/modelagem-de-dados-em-banco-de-dados-relacional/) <br>
-2 - [Banco de Dados com Modelagem de Dados, Ferramenta CASE e SQL](https://www.udemy.com/course/modelagem-de-dados-sql-basico/) <br>
+
+Siga para [Modelagem de DW](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/0-Modelagem-DW) <br>
 
 **Ferramenta de Modelagem**
 
