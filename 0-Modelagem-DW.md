@@ -5,7 +5,6 @@
 
 1 - [ Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES](https://www.udemy.com/course/-modelagem-dados-em-dw-e-curso-sql-para-iniciantes/) - OK<br>
 2 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/) <br>
-3 - [Desenhando Modelos Dimensionais para Data Warehouses (DIM1000)](https://ead.openin.com.br/curso/dim1000-desenhando-modelos-de-dados-dimensionais-para-data-warehouses/) <br>
 
 [Retornar a Data Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
