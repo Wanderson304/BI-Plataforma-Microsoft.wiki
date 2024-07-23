@@ -32,6 +32,7 @@ Associado a [Gestao de Operação de Banco de Dados](https://github.com/Wanderso
 4 - [Dax e Modelagem](https://www.youtube.com/watch?v=fj9jAAYY0w8&list=PL6qGoGo_99387GmdWAo7Sg4UXzxSl27VD) <br>
 5 - [Modelagem de Dados 2](https://www.youtube.com/watch?v=x-esxN3_P38&list=PLwLsZvZoONrFDK8UlgGAZH6U-_LBt3aZo&index=7)<br>
 
+[Seguir Modelagem Power Query](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/1.4-Modelagem---Power-Query) <br>
 [Seguir para formação Data Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
 **Outros**
