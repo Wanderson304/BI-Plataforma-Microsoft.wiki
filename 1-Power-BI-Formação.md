@@ -1,6 +1,7 @@
 **Treinamentos Power BI**
 
 Associado a [Gestao de Operação de Banco de Dados](https://github.com/Wanderson304/GSTI-Gestao-de-Operacao-de-Banco-de-Dados/wiki/Gest%C3%A3o-Governan%C3%A7a-de-Dados) <br>
+Associado a  [Formação Data Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
 [Ferramenta Bravo.bi]( https://bravo.bi/) <br>
 [Documentação do Power BI](https://docs.microsoft.com/pt-br/power-bi/) - [Parei aqui](https://docs.microsoft.com/pt-br/power-bi/service-dataflows-overview)<br>
@@ -33,7 +34,6 @@ Associado a [Gestao de Operação de Banco de Dados](https://github.com/Wanderso
 5 - [Modelagem de Dados 2](https://www.youtube.com/watch?v=x-esxN3_P38&list=PLwLsZvZoONrFDK8UlgGAZH6U-_LBt3aZo&index=7)<br>
 
 [Seguir Modelagem Power Query](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/1.4-Modelagem---Power-Query) <br>
-[Seguir para formação Data Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
 **Outros**
 
