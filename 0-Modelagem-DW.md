@@ -7,6 +7,7 @@
 1.1 - [Modelagem do Data Warehouse](https://www.alura.com.br/curso-online-modelagem-data-warehouse-atributos-hierarquia-indicadores) <br>
 1.2 - [Projeto DW - Criação e População de BD OLTP PostgreSQL](https://www.youtube.com/watch?v=efcepI0VbW8&list=PLxSZrGFp1e41Bt6k_8FVrTQt4mDEZmnaw) <br>
 1.3 - [Projeto Dash com  PDI CDE](https://www.youtube.com/watch?v=jsRUpBXdcck&list=PLK35kLfkcOIww9iSXfHMy5VM38-95aXDs) <br>
+1.4 - [Modelagem de dados para Data Warehouse](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/?couponCode=2021PM25) <br>
 
 Siga para formação de [Data Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
