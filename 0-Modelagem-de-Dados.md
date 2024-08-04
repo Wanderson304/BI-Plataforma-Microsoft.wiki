@@ -1,7 +1,7 @@
 
 **Modelagem de Dados**
 
-Associado a [Modelagem de Dados](https://github.com/Wanderson304/SQL-Sever/wiki/0-Modelagem-de-Dados/_edit)
+Associado a [Modelagem de Dados](https://github.com/Wanderson304/SQL-Sever/wiki/0-Modelagem-de-Dados)
 
 1 - [Modelagem de Dados em Banco de Dados Relacional](https://www.udemy.com/course/modelagem-de-dados-em-banco-de-dados-relacional/) <br>
 
