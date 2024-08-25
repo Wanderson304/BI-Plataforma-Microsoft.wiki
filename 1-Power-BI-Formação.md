@@ -53,8 +53,8 @@ Seguir para [Modelagem Power Query](https://github.com/Wanderson304/BI-Plataform
 [[Power BI] 11 Formas de Compartilhar - Parte 1: Contas Gratuitas](https://www.youtube.com/watch?v=atVgYkmRO94&t=20s) - [[ TOP ]]<br> 
 [[Power BI] 11 Formas de Compartilhar - Parte 2: PRO, Sharepoint e Espaço de Trabalho](https://www.youtube.com/watch?v=0aPXOnrjrvI&t=9s)  - [[ TOP ]]<br>
 
-**Obs**
-- Ver o curso da Data Science  
+**Em observação**
+- [Master Power BI - De A à Z](https://www.udemy.com/course/curso-completo-master-power-bi/?couponCode=SKILLS4SALEA)<br>
 - [Após a formação acima siga para a formação de Data Engineer](https://github.com/Wanderson304/Data-Engineer-/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
 **Assuntos importantes**
