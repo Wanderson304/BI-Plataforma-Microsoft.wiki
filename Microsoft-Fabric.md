@@ -5,7 +5,7 @@
 
 [Visão 360 graus do Microsoft Fabric](https://www.youtube.com/watch?v=821nERIoiYo&list=PLmsFUfdnGr3xD4vtAM4Jvsb1qRAD7wrMP) <br>
 [Introdução ao Microsoft Fabric](https://www.youtube.com/watch?v=f69ZDw0A5Sk&list=PLNZqHhJp9syVFToV9ZrC0Y4nb0KH43OD8) <br>
-[Arquiteturas Modernas de Dados](Arquiteturas Modernas de Dados) <br>
+[Arquiteturas Modernas de Dados](https://www.youtube.com/watch?v=SAhVPxRRiPY&t=14s) <br>
 [Microsoft Fabric: 💰Preços Revelados - Acessível e Transformador para sua Análise de Dados!](https://www.youtube.com/watch?v=-rnGegC2gZc) <br>
 [Bing News Data Analytics- End to End Azure Data Engineering Project using Microsoft Fabric](https://youtube.com/watch?v=okrKwdn9Z34&list=PLrG_BXEk3kXyEV0dzmAN-49tLrQsM0jUa) <br>
 [Introdução ao Synapse Data Warehouse no Microsoft Fabric](https://www.youtube.com/watch?v=CT1tAS-_PMA) <br>
