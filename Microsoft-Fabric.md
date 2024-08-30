@@ -14,3 +14,8 @@ Associado a [Power BI Embedded](https://github.com/Wanderson304/BI-Plataforma-Mi
 [Estudo Guiado Certificação Microsoft Fabric ](https://www.youtube.com/watch?v=IlT2OW5ZlbY&list=PLEG7l1mtwYp2z5TKhruvCVP5LGuyzm4UG) <br>
 [Microsoft Fabric - Arquitetura e Engenharia de Dados](https://www.udemy.com/course/curso-microsoft-fabric/?couponCode=SKILLS4SALEA) <br>
 
+**Certificações**
+
+[????]() <br>
+[????]() <br>
+
