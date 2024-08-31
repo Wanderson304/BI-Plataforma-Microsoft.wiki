@@ -110,5 +110,3 @@ Seguir para [Modelagem Power Query](https://github.com/Wanderson304/BI-Plataform
 [Talk - Youtube](https://www.youtube.com/channel/UCh3MH-ixSt1HEkGpeh3bQyQ/playlists) - Muito bom... <br>
 [Guiadax](https://www.guiadax.com.br/) - MAX  - OK<br>
 [Dribbble](https://dribbble.com/search/dashboard) - [[Exemplos e inspiração de Dash]] <br>
-[Pinterest](https://br.pinterest.com/search/pins/?q=dash&rs=typed) - [[Exemplos e inspiração de Dash]] <br>
-[Instant eyedropper](http://instant-eyedropper.com/#google_vignette) - [[Ferramenta para saber cores de uma página web]]<br>
