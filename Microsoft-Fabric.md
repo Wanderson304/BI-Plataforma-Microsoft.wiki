@@ -14,6 +14,7 @@ Associado a [Databricks](https://github.com/Wanderson304/Data-Engineer/wiki/Data
 [Introdução ao Synapse Data Warehouse no Microsoft Fabric](https://www.youtube.com/watch?v=CT1tAS-_PMA) <br>
 [Estudo Guiado Certificação Microsoft Fabric ](https://www.youtube.com/watch?v=IlT2OW5ZlbY&list=PLEG7l1mtwYp2z5TKhruvCVP5LGuyzm4UG) <br>
 [Microsoft Fabric - Arquitetura e Engenharia de Dados](https://www.udemy.com/course/curso-microsoft-fabric/?couponCode=SKILLS4SALEA) <br>
+[Microsoft Fabric Analytics Engineer - Get ready for Exam DP-600](https://learn.microsoft.com/en-us/plans/782wtyq17ez3my)<br>
 
 **Certificações**
 
