@@ -100,6 +100,7 @@ Seguir para [Modelagem Power Query](https://github.com/Wanderson304/BI-Plataform
 
 [Como Combinar Várias Abas do Excel em Uma Única Tabela no Power BI | Aprenda Power BI](https://www.youtube.com/watch?v=Pue4kzs6VD0) - [[TOP]] <br>
 [Juntar Planilhas e Arquivos do Excel no Power BI](https://www.youtube.com/watch?v=q8qAdgPhcNc&t=14s) - [[TOP]] <br>
+[FÁCIL: Aprenda a Criar Tabela Calendário no Power BI de Forma Prática e Eficiente](https://www.youtube.com/watch?v=hQCQ0nXqJyI) <br>
 
 **Sites e Blogs**
 
