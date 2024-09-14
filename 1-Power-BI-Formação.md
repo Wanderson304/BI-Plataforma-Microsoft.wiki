@@ -30,9 +30,8 @@ Associado a  [Formação Data Engineer](https://github.com/Wanderson304/Data-Eng
 
 1 - [[POWER BI] DAX e Modelagem de Dados](https://www.youtube.com/watch?v=fj9jAAYY0w8&list=PL6qGoGo_99387GmdWAo7Sg4UXzxSl27VD) - **OK**<br>
 2 - [ETL e Power Query](https://www.youtube.com/watch?v=hiKgkuzAXos&list=PL6qGoGo_9938vlvvl-tK7lIou-ighG5xE) - **OK** <br>
-3 - [Power Query II](https://www.youtube.com/watch?v=-7XEvyTwGek&list=PL6X1uOqoBPc1PuxTcI0dJhv3lfWcG73p8) - 04 - OK <br>
-4 - [Dax e Modelagem](https://www.youtube.com/watch?v=fj9jAAYY0w8&list=PL6qGoGo_99387GmdWAo7Sg4UXzxSl27VD) <br>
-5 - [Modelagem de Dados 2](https://www.youtube.com/watch?v=x-esxN3_P38&list=PLwLsZvZoONrFDK8UlgGAZH6U-_LBt3aZo&index=7)<br>
+3 - [Dax e Modelagem](https://www.youtube.com/watch?v=fj9jAAYY0w8&list=PL6qGoGo_99387GmdWAo7Sg4UXzxSl27VD) <br>
+4 - [Modelagem de Dados 2](https://www.youtube.com/watch?v=x-esxN3_P38&list=PLwLsZvZoONrFDK8UlgGAZH6U-_LBt3aZo&index=7)<br>
 
 Seguir para [Modelagem Power Query](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/1.4-Modelagem---Power-Query) <br>
 
