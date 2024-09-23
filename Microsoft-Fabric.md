@@ -1,5 +1,6 @@
 **Microsoft Fabric**
 
+[Página de Serviço do Produto](https://azure.microsoft.com/pt-br/pricing/details/microsoft-fabric/) <br>
 [Doc Microsoft Fabric - Geral](https://learn.microsoft.com/pt-br/fabric/) <br>
 [Doc Microsoft Fabric - Técnica](https://learn.microsoft.com/pt-br/fabric/get-started/microsoft-fabric-overview) <br>
 
