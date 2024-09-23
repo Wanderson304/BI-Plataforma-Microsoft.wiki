@@ -18,7 +18,7 @@ Associado a [Databricks](https://github.com/Wanderson304/Data-Engineer/wiki/Data
 
 **Licenciamento**
 
-[????]() <br>
+[Doc Licenciamento Microsoft Fabric](https://learn.microsoft.com/pt-br/fabric/enterprise/licenses) <br>
 [????]() <br>
 
 **Certificações**
