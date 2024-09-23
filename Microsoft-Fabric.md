@@ -7,7 +7,7 @@
 Associado a [Power BI Embedded](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/1.1-Power-BI--Embedded) <br>
 Associado a [Databricks](https://github.com/Wanderson304/Data-Engineer/wiki/Databricks) <br>
 
-[Visão 360 graus do Microsoft Fabric](https://www.youtube.com/watch?v=821nERIoiYo&list=PLmsFUfdnGr3xD4vtAM4Jvsb1qRAD7wrMP) - Aula 01 - ... <br>
+[Visão 360 graus do Microsoft Fabric](https://www.youtube.com/watch?v=821nERIoiYo&list=PLmsFUfdnGr3xD4vtAM4Jvsb1qRAD7wrMP) - Aula 01 - 00:20:00 <br>
 [Introdução ao Microsoft Fabric](https://www.youtube.com/watch?v=f69ZDw0A5Sk&list=PLNZqHhJp9syVFToV9ZrC0Y4nb0KH43OD8) <br>
 [Arquiteturas Modernas de Dados](https://www.youtube.com/watch?v=SAhVPxRRiPY&t=14s) <br>
 [Microsoft Fabric: 💰Preços Revelados - Acessível e Transformador para sua Análise de Dados!](https://www.youtube.com/watch?v=-rnGegC2gZc) <br>
