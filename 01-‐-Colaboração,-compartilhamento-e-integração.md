@@ -1,0 +1,1 @@
+**Colaboração, compartilhamento e integração**
