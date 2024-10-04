@@ -14,4 +14,8 @@
 [Implementar e gerenciar um ambiente analítico](https://learn.microsoft.com/en-us/training/paths/implement-manage-analytics-environment/) <br>
 [[ POWER BI ] Administrando o Ambiente ONLINE com REST API](https://www.youtube.com/watch?v=QzuB61Jz8_A) <br>
 
+**Outros**
+
+[Habilitar Publicação na Web](https://www.youtube.com/watch?v=JuGYS8CNGqc) <br>
+
 
