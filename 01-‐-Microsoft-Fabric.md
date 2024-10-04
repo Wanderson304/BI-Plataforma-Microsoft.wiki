@@ -11,6 +11,7 @@ Associado a [Databricks](https://github.com/Wanderson304/Data-Engineer/wiki/Data
 
 [Introdução ao Microsoft Fabric: Conheça a Plataforma e suas possibilidades](https://www.youtube.com/watch?v=up1CdJX5SrM) - OK <br>
 [Microsoft Fabric: Essa NOVIDADE vai REVOLUCIONAR o Power BI](https://www.youtube.com/watch?v=qda25otGwD0) <br>
+[Criando um Data Warehouse no Fabric e conectando o Power BI nos dados](https://www.youtube.com/watch?v=RmFahJMxPuc) <br>
 
 [Visão 360 graus do Microsoft Fabric](https://www.youtube.com/watch?v=821nERIoiYo&list=PLmsFUfdnGr3xD4vtAM4Jvsb1qRAD7wrMP) - Aula 01 - 00:30:00 <br>
 [Introdução ao Microsoft Fabric](https://www.youtube.com/watch?v=f69ZDw0A5Sk&list=PLNZqHhJp9syVFToV9ZrC0Y4nb0KH43OD8) <br>
