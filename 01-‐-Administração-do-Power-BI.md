@@ -5,6 +5,10 @@
 
 [Doc Microsoft Fabric para administradores](https://docs.microsoft.com/pt-br/power-bi/admin/) - **Geral**<br>
 [Doc Microsoft Fabric para administradores](https://learn.microsoft.com/pt-br/fabric/admin/microsoft-fabric-admin) - **Técnica**<br>
+
+[Doc Colaboração, compartilhamento e integração](https://learn.microsoft.com/pt-br/power-bi/collaborate-share/) - **Geral** <br>
+[Doc Colaboração, compartilhamento e integração](https://learn.microsoft.com/pt-br/power-bi/collaborate-share/service-how-to-collaborate-distribute-dashboards-reports) - **Técnica** <br>
+
 [Doc Monitoramento e Gerenciamento do Power BI](https://learn.microsoft.com/pt-br/power-bi/admin/service-admin-portal) <br>
 
 Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Microsoft-Fabric) <br>
