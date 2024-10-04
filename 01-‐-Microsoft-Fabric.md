@@ -4,7 +4,7 @@
 [Doc Microsoft Fabric - Geral](https://learn.microsoft.com/pt-br/fabric/) <br>
 [Doc Microsoft Fabric - Técnica](https://learn.microsoft.com/pt-br/fabric/get-started/microsoft-fabric-overview) <br>
 
-Associado [Power BI Formação](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/1-Power-BI-Forma%C3%A7%C3%A3o) <br>
+Associado a [Power BI Formação](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/1-Power-BI-Forma%C3%A7%C3%A3o) <br>
 Associado a [Administração Power BI](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/01-%E2%80%90-Administra%C3%A7%C3%A3o-do-Power-BI) <br>
 Associado a [Power BI Embedded](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/1.1-Power-BI--Embedded) <br>
 Associado a [Databricks](https://github.com/Wanderson304/Data-Engineer/wiki/Databricks) <br>
