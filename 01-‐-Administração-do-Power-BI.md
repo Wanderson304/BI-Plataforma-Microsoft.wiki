@@ -11,7 +11,6 @@ Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Mic
 
 **Formação**
 
-[Introdução à administração do Power BI](https://learn.microsoft.com/pt-br/training/paths/introduction-power-bi-administration/) <br>
 [Entender a função de administrador do Power BI](https://learn.microsoft.com/pt-br/training/modules/power-bi-admin-intro/) <br>
 [Power BI - Implantação e Administração](https://www.udemy.com/course/powerbi-implantacao/) <br>
 [Implementar e gerenciar um ambiente analítico](https://learn.microsoft.com/en-us/training/paths/implement-manage-analytics-environment/) <br>
