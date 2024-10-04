@@ -40,13 +40,9 @@ Associado a [Databricks](https://github.com/Wanderson304/Data-Engineer/wiki/Data
 [Curso Fabric Analytics Engineer Associate](https://learn.microsoft.com/pt-br/training/courses/dp-600t00) <br>
 [Microsoft Fabric: The Ultimate Guide (with Projects)](https://www.udemy.com/course/microsoft-fabric-the-ultimate-guide/?couponCode=2021PM25) <br>
 
-**_Azure Data Engineer Associate_** <br>
 
-[Detalhes do Exame](https://learn.microsoft.com/pt-br/credentials/certifications/azure-data-engineer/?source=recommendations&practice-assessment-type=certification) <br>
-[Guia do Exame](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/dp-203) <br>
-[Curso Engenharia de dados no Microsoft Azure](https://learn.microsoft.com/pt-br/training/modules/microsoft-azure-data-engineering-academic-programs/?source=recommendations) <br>
-[Curso Engenharia de dados no Microsoft Azure ](https://learn.microsoft.com/pt-br/training/courses/dp-203t00) <br>
-[DP-203 - Data Engineering on Microsoft Azure](https://www.udemy.com/course/data-engineering-on-microsoft-azure/?couponCode=2021PM25) <br>
+
+
 
 
 
