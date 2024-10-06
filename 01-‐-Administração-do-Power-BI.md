@@ -5,6 +5,7 @@
 
 [Doc Microsoft Fabric para administradores](https://docs.microsoft.com/pt-br/power-bi/admin/) - **Geral**<br>
 [Doc Microsoft Fabric para administradores](https://learn.microsoft.com/pt-br/fabric/admin/microsoft-fabric-admin) - **Técnica**<br>
+[Doc API do Power BI](https://learn.microsoft.com/pt-br/rest/api/power-bi/admin) <br>
 
 [Doc Monitoramento e Gerenciamento do Power BI](https://learn.microsoft.com/pt-br/power-bi/admin/service-admin-portal) <br>
 
