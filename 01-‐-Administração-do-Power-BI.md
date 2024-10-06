@@ -12,7 +12,7 @@ Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Mic
 
 **Formação**
 
-[Entender a função de administrador do Power BI](https://learn.microsoft.com/pt-br/training/modules/power-bi-admin-intro/) [Parei Aqui](https://learn.microsoft.com/pt-br/training/modules/power-bi-admin-intro/) <br>
+[Entender a função de administrador do Power BI](https://learn.microsoft.com/pt-br/training/modules/power-bi-admin-intro/) - [Parei Aqui](https://learn.microsoft.com/pt-br/training/modules/power-bi-admin-intro/) <br>
 [Power BI - Implantação e Administração](https://www.udemy.com/course/powerbi-implantacao/) <br>
 [[ POWER BI ] Administrando o Ambiente ONLINE com REST API](https://www.youtube.com/watch?v=QzuB61Jz8_A) <br>
 
