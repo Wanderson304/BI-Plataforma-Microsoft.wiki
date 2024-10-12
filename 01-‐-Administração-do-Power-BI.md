@@ -17,7 +17,7 @@ Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Mic
 [Power BI - Implantação e Administração](https://www.udemy.com/course/powerbi-implantacao/) - ... <br>
 [[ POWER BI ] Administrando o Ambiente ONLINE com REST API](https://www.youtube.com/watch?v=QzuB61Jz8_A) <br>
 
-Seguir para [Administração Microsoft Fabric](https://learn.microsoft.com/pt-br/training/modules/power-bi-admin-intro/2-tools) <br>
+Seguir para [Administração Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/01-%E2%80%90-Administra%C3%A7%C3%A3o-Microsoft-Fabric) <br>
 
 **Outros**
 
