@@ -51,6 +51,7 @@ Seguir para [Modelagem Power Query](https://github.com/Wanderson304/BI-Plataform
 [Tipo de vizualização no Power BI - Todos](https://docs.microsoft.com/pt-br/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a) <br>
 [[Power BI] 11 Formas de Compartilhar - Parte 1: Contas Gratuitas](https://www.youtube.com/watch?v=atVgYkmRO94&t=20s) - [[ TOP ]]<br> 
 [[Power BI] 11 Formas de Compartilhar - Parte 2: PRO, Sharepoint e Espaço de Trabalho](https://www.youtube.com/watch?v=0aPXOnrjrvI&t=9s)  - [[ TOP ]]<br>
+[Criar conta e publicar no Power BI](https://www.youtube.com/watch?v=9iWNEaGNouM) <br>
 
 **Em observação**
 - [Master Power BI - De A à Z](https://www.udemy.com/course/curso-completo-master-power-bi/?couponCode=SKILLS4SALEA)<br>
