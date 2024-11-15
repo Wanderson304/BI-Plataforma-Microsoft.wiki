@@ -8,7 +8,7 @@ Serviço de integração híbrida de dados que simplifica o ETL em escala <br>
 
 **Treinamentos**
 
-[Curso Basico Engenharia de Dados](https://www.youtube.com/playlist?list=PLs5wTEi6ddhBsgqe6Rs5NBb6rKc9y4tNW) - Aula 12 - ... <br>
+[Curso Basico Engenharia de Dados](https://www.youtube.com/playlist?list=PLs5wTEi6ddhBsgqe6Rs5NBb6rKc9y4tNW) - Aula 14 - ... <br>
 [Azure Data Factory](https://www.youtube.com/playlist?list=PL3CylihEP9UReYhK7ltrHKVFb5rNHPkQ4) <br>
 [Azure Data Factory para Iniciantes](https://www.udemy.com/course/azure_data_factory_para_iniciantes/) <br>
 
