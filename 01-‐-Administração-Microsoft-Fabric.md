@@ -25,6 +25,12 @@ Associado a [Databricks](https://github.com/Wanderson304/Data-Engineer/wiki/Data
 [Microsoft Fabric Analytics Engineer - Get ready for Exam DP-600](https://learn.microsoft.com/en-us/plans/782wtyq17ez3my)<br>
 [Microsoft Fabric - Arquitetura e Engenharia de Dados](https://www.udemy.com/course/curso-microsoft-fabric/?couponCode=SKILLS4SALEA) <br>
 
+
+**Projetos**
+
+[Microsoft Fabric | Arquitetura Medallion de ponta a ponta](https://www.youtube.com/watch?v=4t7d41RyCt4) <br>
+
+
 **Licenciamento**
 
 [Doc Licenciamento Microsoft Fabric](https://learn.microsoft.com/pt-br/fabric/enterprise/licenses) <br>
