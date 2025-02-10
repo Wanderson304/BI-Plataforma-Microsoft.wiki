@@ -67,6 +67,8 @@ Seguir para [Modelagem Power Query](https://github.com/Wanderson304/BI-Plataform
 [CALENDARIO II](https://www.youtube.com/watch?v=IQl9J_KwrkE) <br>
 [CALENDARIO COM LINGUAGEM M](https://www.youtube.com/watch?v=1oJ2m3ZrcHQ&list=PLWfPHxJoa7zu8utbLXnBF_FAQHfXRa8qt&index=6) <br>
 [Diferença entre Datas - Dias em atrazos](https://www.youtube.com/watch?v=yIwIrQp7ga0&list=PLlOVtw2bs-TjBsw7e_Q1sk6D7sv7JHI5c&index=10) <br>
+[Formatar Datas por localidade](https://www.youtube.com/watch?v=wtpstMZwozs&list=PLxjKFMYkZ9OdkcIZVh3vCFfV99o1CHVaX&index=2) - [[TOP]] <br>
+
 [Filtros com Calculate](https://www.youtube.com/watch?v=aQ85FDX_FAU) <br>
 [Comparação com o Ano Anterior](https://www.youtube.com/watch?v=BZfiBIWuTnQ&list=PLV-9aagMq_koV4BVilwsb99f8DwHdMLCM&index=43) <br>
 [Semana - Atual, Passada e Próxima](https://www.youtube.com/watch?v=Xu_upmTwRTU) <br>
