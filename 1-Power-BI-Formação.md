@@ -100,6 +100,7 @@ Seguir para [Modelagem Power Query](https://github.com/Wanderson304/BI-Plataform
 [Power BI – Tratando Dados em Branco](https://www.bidoconceitoapratica.com.br/2018/09/26/power-bi-tratando-dados-em-branco/) <br>
 [BLANK](https://docs.microsoft.com/pt-br/dax/blank-function-dax) <br>
 
+[Como Juntar Várias Abas no Power BI – Juntando as Abas do Excel](https://www.hashtagtreinamentos.com/como-juntar-varias-abas-no-power-bi?gad_source=1&gclid=CjwKCAiA2cu9BhBhEiwAft6IxAIG4svHXfNjgcgohriZ1TNKXMJsmJ7Q6eL7MGP0sYTQPDqOJ3NSUxoCIU0QAvD_BwE) [[2024]] - [[TOP]] <br>
 [Como Combinar Várias Abas do Excel em Uma Única Tabela no Power BI | Aprenda Power BI](https://www.youtube.com/watch?v=Pue4kzs6VD0) - [[TOP]] <br>
 [Juntar Planilhas e Arquivos do Excel no Power BI](https://www.youtube.com/watch?v=q8qAdgPhcNc&t=14s) - [[TOP]] <br>
 [FÁCIL: Aprenda a Criar Tabela Calendário no Power BI de Forma Prática e Eficiente](https://www.youtube.com/watch?v=hQCQ0nXqJyI) <br>
