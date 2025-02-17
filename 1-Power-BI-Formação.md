@@ -104,7 +104,8 @@ Seguir para [Modelagem Power Query](https://github.com/Wanderson304/BI-Plataform
 [Como Combinar Várias Abas do Excel em Uma Única Tabela no Power BI | Aprenda Power BI](https://www.youtube.com/watch?v=Pue4kzs6VD0) - [[TOP]] <br>
 [Juntar Planilhas e Arquivos do Excel no Power BI](https://www.youtube.com/watch?v=q8qAdgPhcNc&t=14s) - [[TOP]] <br>
 [FÁCIL: Aprenda a Criar Tabela Calendário no Power BI de Forma Prática e Eficiente](https://www.youtube.com/watch?v=hQCQ0nXqJyI) <br>
-[Ordenar Nome do Mês no Power BI - Cronologicamente](https://www.youtube.com/watch?v=UyA1tMFhifE) <br>
+[Ordenar Nome do Mês no Power BI - Cronologicamente - Opção I](https://www.youtube.com/watch?v=UyA1tMFhifE) <br>
+[Ordenar Nome do Mês no Power BI - Cronologicamente - Opção II](https://www.youtube.com/watch?v=jcQoCKDBSQQ&list=PLxjKFMYkZ9OdkcIZVh3vCFfV99o1CHVaX&index=4) <br>
 
 **Sites e Blogs**
 
