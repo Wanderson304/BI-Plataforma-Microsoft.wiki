@@ -10,4 +10,4 @@
 [Power BI - Como usar Gateway com banco SQL Server e atualizar dados na nuvem?](https://www.youtube.com/watch?v=TmtkWWH0-I0) <br>
 [Utilizando Data Gateway no Power BI](https://www.youtube.com/watch?v=ylVETFmGJos) <br>
 [Power BI Data Gateway, Enterprise ou Personal](https://www.youtube.com/watch?v=DwuCFscOaLI) <br>
-[Gateway no Power BI: entenda o que é, e aprenda como configurar](https://blog.bi9.com.br/gateway-no-power-bi-entenda-o-que-e/) - [[base para usar junto com Protheus) <br>
+[Gateway no Power BI: entenda o que é, e aprenda como configurar](https://blog.bi9.com.br/gateway-no-power-bi-entenda-o-que-e/) - Base para usar junto com Protheus <br>
