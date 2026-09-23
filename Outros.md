@@ -6,6 +6,7 @@
 
 [Dados.gov](http://www.dados.gov.br/dataset?res_format=CSV&organization=ministerio-da-fazenda-mf) <br>
 [Como obter e publicar dados do Access no Power BI](https://www.youtube.com/watch?v=EhLN-bj4p18) <br>
+[Métricas no Power BI - Gerencie seus indicadores em um só lugar](https://www.youtube.com/watch?v=CLt-6rbNA4I) <br>
 
 **Tratamento de imagens**
 
