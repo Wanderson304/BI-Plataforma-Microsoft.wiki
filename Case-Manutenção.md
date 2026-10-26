@@ -6,7 +6,7 @@
 
 [Dashboard Manutenção Completo no Power BI](https://www.youtube.com/watch?v=RTack-1vves) <br>
 [Dashboard de Manutenção com Disponibilidade e Utilização física em Power BI](https://www.youtube.com/watch?v=ZUO3-8ISXuc) <br>
-[X-Dashboards ] Dashboard de MANUTENÇÃO (PCM) com cálculo de MTBF e MTTR]](https://www.youtube.com/watch?v=NOXLAdPcoA4) <br>
+[X-Dashboards - Dashboard de MANUTENÇÃO (PCM) com cálculo de MTBF e MTTR](https://www.youtube.com/watch?v=NOXLAdPcoA4) <br>
 [Dashboard Manutenção PCM planejamento controle da Manutenção 3.5 versão White claro](https://www.youtube.com/watch?v=dV0vs3DGG8Q) <br>
 
 
