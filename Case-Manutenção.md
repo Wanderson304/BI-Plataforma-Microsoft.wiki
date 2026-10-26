@@ -1,5 +1,7 @@
 **Case Manutenção**
 
+Associado a [Dash Treinamentos](https://github.com/Wanderson304/BI-Excel/wiki/3-%E2%80%90-Dash-%E2%80%90-treinamentos) <br>
+
 [Como Criar um Dashboard de MANUTENÇÃO no Power BI! (Passo a Passo 2026)](https://www.youtube.com/watch?v=C9KohH0isOM&t=32s) <br>
 [Dashboard de Manutenção (MTTR e MTBF) no Power BI!](https://www.youtube.com/watch?v=e9UdVHGpXVY&t=31s) <br>
 [Como criar um Dashboard de Manutenção com o Power BI - AULA 01](https://www.youtube.com/watch?v=AtTS9vVkz6Q&list=PL8e8sIdSsWv_xlnJ698kvh-8EMTvc8Ijn) <br>
